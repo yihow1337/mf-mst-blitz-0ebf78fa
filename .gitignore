@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local scratch: graded runs read /input and write /output, never the repo.
+/input/
+/output/
+*.in
+*.out
+.venv/
+.DS_Store
